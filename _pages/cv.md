@@ -8,13 +8,13 @@ author_profile: true
 ## Education
 
 - **Sun Yat-sen University, School of Artificial Intelligence** — Master’s student in Computer Technology and Science, September 2025–present.
-- **Sun Yat-sen University, School of Artificial Intelligence** — Bachelor of Engineering in Artificial Intelligence, September 2021–June 2025. GPA: 4.13/5.0; rank: 14/128.
+- **Sun Yat-sen University, School of Artificial Intelligence** — Bachelor of Engineering in Artificial Intelligence, September 2021–June 2025. 
 
 ## Research & Development Skills
 
 Python, JavaScript, Vue, Flask, HTML/CSS, Git, and Linux; interaction prototyping, user research, experimental evaluation, frontend–backend integration, and server deployment.
 
-See [Research & Projects](/research/) for project details and [Publications](/publications/) for publication information.
+See [Research & Projects](/research/) for project and publication details.
 
 ## Competitions
 
@@ -24,8 +24,8 @@ See [Research & Projects](/research/) for project details and [Publications](/pu
 ## Honors & Awards
 
 - National Encouragement Scholarship (December 2023).
-- Tseng Hin Chi Education Foundation Scholarship, ranked 2/625 (March 2023).
 - Sun Yat-sen University Outstanding Student Scholarships, first and third prizes (December 2022 and November 2023).
+- One-Star Volunteer, Sun Yat-sen University.
 
 ## Contact
 

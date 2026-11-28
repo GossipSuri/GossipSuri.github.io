@@ -26,3 +26,12 @@ html:not([data-theme="dark"]) .page__content a { color: #224b8d; }
   .page__content { font-size: 15px; }
   .page__title { font-size: 1.4rem; }
 }
+
+/* Home page sections for a recruiter-friendly portfolio overview. */
+.home-project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.home-project { display: flex; flex-direction: column; gap: .55rem; min-width: 0; padding: 1rem; border: 1px solid var(--global-border-color); border-radius: 10px; color: var(--global-text-color) !important; text-decoration: none !important; transition: transform .18s ease, box-shadow .18s ease; }
+.home-project:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(0,0,0,.08); }
+.home-project strong { font-size: 1.05em; line-height: 1.35; }
+.home-project > span:last-child { font-size: .88em; line-height: 1.55; }
+.home-project__tag { align-self: flex-start; padding: .2rem .5rem; border-radius: 4px; background: #063ca5; color: #fff; font-size: .7em; font-weight: 700; }
+@media (max-width: 800px) { .home-project-grid { grid-template-columns: 1fr; } }
