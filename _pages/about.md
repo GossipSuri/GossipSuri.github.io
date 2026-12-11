@@ -45,11 +45,6 @@ I am currently seeking **internship opportunities in AI agents and LLM applicati
 
 **B.Eng. in Artificial Intelligence** · Sun Yat-sen University · 2021–2025
 
-## What I Bring
-
-- **Build:** Python, JavaScript, Vue, Flask, HTML/CSS; frontend–backend integration and deployment.
-- **Study:** Interviews, formative research, user experiments, and evaluation of interactive systems.
-- **Connect:** Translate user needs and research findings into clear product flows and working prototypes.
 
 ## Honors
 
